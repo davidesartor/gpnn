@@ -138,7 +138,7 @@ Caveats on the cluster labels: several papers whose content is theory sit in emp
 - Front-matter quirks: `liu2025-perfect-diffusion-tc0` and `deebert-acl2020` have commentary in their `id:` field (the filename was used); two notes have commentary after the cluster name (only the first token was used); one note is cluster C but says its primary home is probably D (kept as C).
 - Some relations mention ids with no note (e.g. TESS 2305.08379, GET 2401.08639, LaDiR 2510.04573). They appear as NO-NOTE nodes with unknown cluster.
 - Edge direction for symmetric relations ("parallel", "sibling", "consistent with") is a convention (later → earlier) and carries no citation meaning.
-- Scripts (not in the repo): `build_graph.py` and `build_maps.py` in the session scratchpad. Re-running them regenerates every file in `graph/`.
+- Scripts: `graph/scripts/build_graph.py` and `graph/scripts/build_maps.py` (they pass an intermediate graph.json through a scratch directory; set the paths at the top before re-running). Re-running them regenerates every file in `graph/`.
 
 ## Map index
 
