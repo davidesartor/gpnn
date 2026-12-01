@@ -21,9 +21,9 @@ Each idea is tied to 2–3 papers from the corpus. The evidence is abstract- or 
    - TRM (2510.04871), ARC Prize HRM analysis, TRM-on-ARC analysis (2512.11847).
 
 7. **Deterministic recursion gets stuck, and noise plus many tries unsticks it.** On Sudoku, a recursive solver often settles on a wrong fixed point. Adding noise and restarts, then choosing among the candidates, takes it from ~87% to ~99%. That usually costs much more inference compute, and it has been shown on Sudoku, not on ARC.
-   - PTRM (2605.19943), Equilibrium Reasoners (2605.21488), FRM (2606.29150, the only one that reports FLOPs).
+   - PTRM (2605.19943), Equilibrium Reasoners (2605.21488), FRM (2606.29150, the only one that reports FLOPs; that figure is in the cluster summaries, not the FRM note).
 
-8. **A diffusion LM can loop inside each denoising step.** Instead of only taking more denoising steps, you can run the denoiser's middle layers several times per step. At the same parameter count this improves quality and saves training FLOPs at ~150M scale. Halting adaptively removes a third or more of the loops.
+8. **A diffusion LM can loop inside each denoising step.** Instead of only taking more denoising steps, you can run the denoiser's middle layers several times per step. At the same parameter count this improves quality and saves training FLOPs at ~150M scale. Halting adaptively removes roughly a quarter to a third of the loops (26–35% in Looped UDLM).
    - LoopMDM (2605.26106), Looped UDLM (2610.30066), R-MDM (2606.18022).
 
 9. **A diffusion LM can also carry a memory between steps.** Standard masked diffusion throws away its hidden state after every step and keeps only the tokens. Feeding the previous estimate or latent back in (self-conditioning) turns the denoising steps into a real serial computation. Doing that well at depth requires training on the model's own states.

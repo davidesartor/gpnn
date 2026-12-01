@@ -41,11 +41,11 @@ The most important single distinction in the corpus is **K versus z**. One optio
 
 **Established (moderate, abstract-level, several independent groups)**
 - **Masked diffusion is less compute-efficient than AR on loss when compute-bound.** Nie et al. (2410.18514) report a ~16× training-compute gap for equal loss [abs]. Sahoo et al. (2602.15014) recover ~12% FLOP efficiency with a cross-entropy objective [abs]. Matching: training FLOPs.
-- **Diffusion overtakes AR when unique data is scarce and repeated** (2507.15857, 2511.03276) [abs]. Matching: training FLOPs plus unique tokens. Counterpoint (2510.04071, snippet only): token dropout explains much of this, and a regularised AR model behaves similarly.
+- **Diffusion overtakes AR when unique data is scarce and repeated** (2507.15857, 2511.03276) [abs]. Matching: training FLOPs plus unique tokens (2507.15857); params plus unique data, FLOP basis not stated (2511.03276). Counterpoint (2510.04071, snippet only): token dropout explains much of this, and a regularised AR model behaves similarly.
 - **Masked vs uniform:** von Rütte et al. (2512.10858) find similar loss when compute-bound, with uniform diffusion preferring more parameters and less data, up to 10B / 1e22 FLOPs [abs]. Uniform diffusion (Duo) is reported better on GSM8K at 1.7B despite worse perplexity (2602.15014) [abs]; the FLOP match for that GSM8K comparison was not visible.
 - **Most competitive large dLLMs are converted from AR checkpoints** (LLaDA2.0, SDAR, DiffusionGemma). The same-parent comparisons that were found show a quality cost: DiffusionGemma 77.6 vs 82.6 MMLU-Pro against its AR parent Gemma 4 26B-A4B [abs: NVIDIA model card]; Gemini Diffusion vs Flash-Lite GPQA 40.4 vs 56.5 [abs: model page].
-- **Looping inside the denoiser helps at fixed parameters.** At least four groups report this: LoopMDM (+8.5 GSM8K points, params-matched) [abs]; R-MDM; Looped UDLM; dLoop; CoFRe.
-- **Looped denoisers reach a target NLL with fewer training FLOPs at ~125–170M:** LoopMDM up to 3.3× [abs]; Looped UDLM 2.8× (OWT) / 3.3× (FineWeb-Edu) [abs].
+- **Looping inside the denoiser helps at fixed parameters.** At least four groups report this: LoopMDM (up to +8.5 GSM8K points, params-matched) [abs]; R-MDM; Looped UDLM; dLoop; CoFRe.
+- **Looped denoisers reach a target NLL with fewer training FLOPs at ~125–170M:** LoopMDM up to 3.3× [abs]; Looped UDLM up to 2.8× (OWT) / 3.3× (FineWeb-Edu) [abs].
 - **Adaptive inner-loop halting** keeps most of the gain with far fewer loops. Looped UDLM uses 26.0% / 34.8% fewer loops at equal accuracy [abs]; LoopMDM, R-MDM and ALoDLM report the same direction.
 - **Carrying continuous state across denoising steps helps.** The line runs from self-conditioning in 2022 through RIN, Loopholing (Countdown4 45% → 56.3% [abs]), CSRR, MetaState and FRM to Looped Flows.
 - **Flow LMs:** continuous flows over one-hot, simplex or embedding representations are competitive with discrete diffusion on Gen-PPL, and flow-map distillation gives usable 1–4-step text (FMLM, CFM, Scaling CFM at 1.7B / 2.1T tokens, FMLM\*). At equal NFE, FMLM\* beats FMLM at 1/2/4 steps on OWT gPPL: 113.91 / 93.66 / 73.86 vs 168.30 / 133.29 / 111.31 [README].
@@ -68,7 +68,7 @@ The most important single distinction in the corpus is **K versus z**. One optio
 ### 2.2 Looped / recurrent-depth LMs at scale (cluster B)
 
 **Established (moderate)**
-- **At matched stored parameters, looped models beat their non-looped twins:** Saunshi et al. (2502.17416), Parcae (−6.3% val ppl, params and data matched [abs]), Closing the Loop (iso-param), Hyperloop.
+- **At matched stored parameters, looped models beat their non-looped twins:** Saunshi et al. (2502.17416), Parcae (parameter- and data-matched vs Transformers [abs]; separately, up to 6.3% lower val ppl than prior large-scale looped models [abs]), Closing the Loop (iso-param), Hyperloop.
 - **At matched per-token inference FLOPs or effective depth, a non-shared dense model is level or ahead.**
   - Iso-depth scaling law φ = 0.46, i.e. one recurrence is worth less than half a unique layer (0.65 with hyperconnections); r=4, 410M looped ≈ 580M non-looped quality at 1B-non-looped training cost [abs].
   - Closing the Loop only "approaches" a 3.9B dense model at matched inference compute, with 36% of the params [2nd].
@@ -96,7 +96,7 @@ The most important single distinction in the corpus is **K versus z**. One optio
 - **HRM's H/L hierarchy is not the active ingredient; outer-loop deep supervision is.**
   - ARC Prize analysis [2nd]: a similarly sized transformer comes within ~5 pp; hierarchy 35.7 → 39.0 vs deep supervision ~19 → 39.
   - Ge/Liao/Poggio (2510.00355) [abs].
-  - TRM's simplification (7M, 2 layers) beats HRM (27M): Sudoku-Extreme 87.4 vs 55.0, Maze-Hard 85.3 vs 74.5, ARC-1 ~45 vs ~40, ARC-2 8 vs 5 [abs + snippets]. Not param-matched; TRM is smaller.
+  - TRM's simplification (7M, 2 layers; the Sudoku figure is the 5M MLP-T variant, attention variant 74.7) beats HRM (27M): Sudoku-Extreme 87.4 vs 55.0, Maze-Hard 85.3 vs 74.5, ARC-1 ~45 vs ~40, ARC-2 8 vs 5 [abs + snippets]. Not param-matched; TRM is smaller.
 - **ARC scores depend on transductive puzzle-ID embeddings and augmentation voting.** 2512.11847: TRM gets zero accuracy without the puzzle ID; 1000-sample voting adds ~11 pp; most accuracy is already reached at the first recursion step [abs].
 - **Public-eval numbers shrink on semi-private sets.** HRM: ~41% → 32% on ARC-1, 2% on ARC-2 [2nd: ARC Prize]. The TRM README warns that ARC-AGI-2 training data contains some ARC-AGI-1 eval data [README].
 - **Deterministic recursion gets stuck in bad fixed points, and test-time stochastic breadth fixes much of it on Sudoku.** Six groups:
@@ -105,12 +105,12 @@ The most important single distinction in the corpus is **K versus z**. One optio
   - EqR >99 (breadth 128)
   - GRAM 97.0
   - Energy-guided 98.97 (K=128)
-  - Looped Flows 97.9
+  - Looped Flows 97.9 (cluster-C summary only; not in notes/2609.11801.md)
 
-  Almost none match inference FLOPs. The exception is FRM: the same 98.7% peak as EqR at 44× fewer inference FLOPs [abs + README].
+  Almost none match inference FLOPs. The exception is FRM: the same 98.7% peak as EqR at 44× fewer inference FLOPs [abs; recorded only in cluster summaries, not in notes/2606.29150.md].
 
 **Contested**
-- **Does recursion depth itself matter?** For Sudoku, yes: Looped Flows goes 74.5 → 97.9 from 8 to 128 steps [abs]. For ARC, unproven: 2512.11847 finds accuracy mostly reached at step 1, and 2609.39967 finds the ACT budget barely helps on ARC/Maze.
+- **Does recursion depth itself matter?** For Sudoku, yes: Looped Flows goes 74.5 → 97.9 from 8 to 128 steps [abs, per cluster-C summary; not in the paper note]. For ARC, unproven: 2512.11847 finds accuracy mostly reached at step 1, and 2609.39967 finds the ACT budget barely helps on ARC/Maze.
 - **ARC gains over TRM** are all public-eval, transductive and unverified on semi-private: Looped Flows 58.8 / 12.2 (ARC-1 / ARC-2) vs TRM 44.6 / 7.8 [abs]; GRAM 52.0 / 11.1 [2nd: author post]; DRM ~50.5 vs 45.7 [2nd, unverified].
 - **Sudoku-Extreme is near saturation (>99%).** Further gains there are weak evidence.
 
@@ -142,7 +142,7 @@ The most important single distinction in the corpus is **K versus z**. One optio
 
 ### 2.5 Adaptive depth, halting and latent reasoning (cluster E, light, mostly CITED-ONLY)
 
-- **Early exit over a fixed stack** (CALM, DeeBERT) hits two systems problems: missing KV for exited tokens and idle batch compute. The MoR README presents weight-tied recursion with per-token routing as the fix, reporting "up to 2× greater inference throughput … at similar accuracy" [README].
+- **Early exit over a fixed stack** (CALM; DeeBERT is encoder-only) hits two systems problems in autoregressive decoding: missing KV for exited tokens and idle batch compute. The MoR README presents weight-tied recursion with per-token routing as the fix, reporting "up to 2× greater inference throughput … at similar accuracy" [README].
 - **PonderNet's geometric-prior KL** remains the reference template for learned halting (method read via a third-party implementation).
 - **Continuous latent thought** (Coconut, 2505.12514): a 2-layer TF with D continuous-thought steps solves graph reachability, vs O(n²) steps for the best known discrete-CoT construction [abs + README]. The gain is parallel width per step (several frontiers in superposition), not fewer serial steps.
 - **Not assessable here:** whether learned halting collapses at LM scale (the older draft claims exit-gate collapse in 2026 looped LMs; not re-verified).
@@ -169,7 +169,10 @@ The most important single distinction in the corpus is **K versus z**. One optio
 6. **Uniform vs masked diffusion.** The Duo II README says "uniform beats masked"; von Rütte finds no clear loss advantage. Is uniform's GSM8K edge robust to FLOP matching?
 7. **Extrapolation in depth.** It works on synthetic tasks (STARS 100% arithmetic; >100 stable recurrences) but not on LM math (Ouro, STARS). Is the gap about training stability or about the task?
 8. **Theory ↔ practice.** Theory proves existence with loop counts growing with n. Practice trains with fixed small K (2–4), and extrapolation degrades. No paper seen measures whether trained looped LMs implement the log-depth constructions.
-9. **Do theory and empirical papers cite each other?** Untestable here, because without reference lists we have no citation edges. See `graph/README.md` for what the stated-relation graph does and does not show.
+9. **Do theory and empirical papers cite each other?** **Untestable as a citation claim**, because there are no reference-list edges. On the stated/inferred relation graph (`graph/`, 265 edges, 97 stated):
+   - Only 8 edges link cluster D with the empirical clusters, and 7 of those 8 go through theory papers filed under empirical clusters (2507.12549, 2610.09759, 2510.13117, 2502.17416).
+   - D–empirical edge density (0.0048) is about the same as density between any two empirical clusters (0.0036). Both are ~24× below within-cluster density, and 81% of edges stay inside one cluster.
+   - So the data fit "they barely interact", but the isolation is not specific to theory: every cluster is siloed. Hubs: TRM, HRM, FLM/FMLM, Huginn, Ouro.
 
 ---
 
@@ -182,12 +185,12 @@ Rows are results where a looped/diffusion/flow model is compared against a basel
 | 1 | Nie et al. 2410.18514 | MDM vs AR loss scaling | ~16× compute gap at equal loss | train FLOPs | abs |
 | 2 | Sahoo et al. 2602.15014 | MDM w/ CE objective vs MDM | +12% FLOP efficiency | train FLOPs | abs |
 | 3 | von Rütte 2512.10858 | masked vs uniform | similar loss when compute-bound; uniform prefers params | train FLOPs | abs |
-| 4 | Prabhudesai 2507.15857 / Ni 2511.03276 | DLM vs AR, repeated data | diffusion wins past critical compute | train FLOPs + unique data | abs |
+| 4 | Prabhudesai 2507.15857 / Ni 2511.03276 | DLM vs AR, repeated data | diffusion wins past critical compute | train FLOPs + unique data (Prabhudesai); params + unique data, FLOPs not stated (Ni) | abs |
 | 5 | DiffusionGemma 2608.00146 | dLLM vs its AR parent | MMLU-Pro 77.6 vs 82.6 | same base/params; inference FLOPs — | abs |
 | 6 | MDLM 2406.07524 | vs SEDD sampling time | 40.1 vs 127.1 s (T=5k) | equal steps, A5000, batch 1 | README |
 | 7 | Khalil & Kundu (ICML 2026) | Dream/LLaDA vs Qwen2.5 | constraint satisfaction Pass@N ~98.7% vs ~31% | inference FLOPs per candidate | abs |
-| 8 | LoopMDM 2605.26106 | looped vs same-size MDM | +8.5 GSM8K pts; same NLL with up to 3.3× fewer train FLOPs | params; train FLOPs | abs |
-| 9 | Looped UDLM 2610.30066 | looped vs non-looped UDLM | 2.8× / 3.3× fewer train FLOPs to NLL; gen-PPL up to 9.8% lower | train FLOPs; NFE (not FLOPs) | abs |
+| 8 | LoopMDM 2605.26106 | looped vs same-size MDM | up to +8.5 GSM8K pts; same NLL with up to 3.3× fewer train FLOPs | params; train FLOPs | abs |
+| 9 | Looped UDLM 2610.30066 | looped vs non-looped UDLM | up to 2.8× / 3.3× fewer train FLOPs to NLL; gen-PPL up to 9.8% lower | train FLOPs; NFE (not FLOPs) | abs |
 | 10 | R-MDM 2606.18022 | L=3 loops vs 1 pass, Countdown-3 T=10 | 92.4% vs 59.4% | "iso-FLOP with fixed params" (ambiguous) | abs |
 | 11 | CoFRe 2605.31215 | FP-MDLM/CoFRe vs MDLM, OWT | Gen PPL 830.8 → 375.6 → 101.8; params −38.8% | 96 block forward passes | README |
 | 12 | ALoDLM 2610.04198 | GFLOPs/token at 93.25% GSM8K | 133.5 vs WeDLM 154.6 | inference FLOPs at fixed accuracy | README |
@@ -196,7 +199,7 @@ Rows are results where a looped/diffusion/flow model is compared against a basel
 | 15 | 2610.09416 | FLM vs MDLM, Maze15 | 95% at 64 steps, 36.5% fewer params | steps (params not matched) | abs |
 | 16 | Saunshi 2502.17416 | k⊗L vs kL⊗1 vs k⊗1 | k⊗L ≈ kL⊗1 ≫ k⊗1 on reasoning; LM ppl worse at iso-FLOP | iso-param and iso-FLOP | abs |
 | 17 | Iso-depth 2604.21106 | looped vs unique layers | φ=0.46 (0.65 w/ hyperconnections); 410M r=4 ≈ 580M | effective depth (≈ per-token FLOPs) | abs |
-| 18 | Parcae 2604.12946 | vs prior looped models | −6.3% val ppl | params + data | abs |
+| 18 | Parcae 2604.12946 | vs prior looped models | up to −6.3% val ppl | params + data | abs |
 | 19 | Closing the Loop 2610.00673 | looped vs dense twin; vs 3.9B dense | iso-param win; "approaches" 3.9B with 36% params | iso-param; iso-inference-FLOP | abs/2nd |
 | 20 | Done Right I 2610.23036 | sandwich vs full-stack loop (730M, 336B tok) | MATH500 20.80 → 32.80 | logical depth / FLOPs | 2nd |
 | 21 | Done Right I 2610.23036 | looped MoE vs 112-layer FF MoE | tie on MATH500; FF leads most others | FLOPs | 2nd |
@@ -205,17 +208,17 @@ Rows are results where a looped/diffusion/flow model is compared against a basel
 | 24 | Loopies 2607.16051 | vs Qwen3-like 30B-A3B, 800B tok | overtakes after ~600B tokens | wall-clock (≈1.42× block FLOPs, 2nd) | abs/2nd |
 | 25 | Done Right II 2610.06833 | learned prior w/ terminal KV | matches full-cache avg with 3× smaller KV | KV memory | abs |
 | 26 | Ouro 2510.25741 | 1 loop vs 4 loops (internal) | MMLU ~40% vs 67.35% | same model | README |
-| 27 | TRM 2510.04871 | 7M TRM vs 27M HRM | Sudoku 87.4 vs 55.0; Maze 85.3 vs 74.5 | not matched (TRM smaller) | abs |
+| 27 | TRM 2510.04871 | TRM (7M; 5M MLP-T on Sudoku) vs 27M HRM | Sudoku 87.4 vs 55.0; Maze 85.3 vs 74.5 | not matched (TRM smaller) | abs |
 | 28 | ARC Prize (HRM) | HRM vs similar-size transformer, ARC-1 | within ~5 pp | params (approx.) | 2nd |
 | 29 | Looped Flows 2609.11801 | vs same-arch TRM | ARC-1 58.8 vs 44.6; ARC-2 12.2 vs 7.8 | stored params; FLOPs — | abs |
 | 30 | EqR 2605.21488 | vs equal-size TRM, Maze-Unique | 98.6 vs 89.4 | params; test-time compute not matched | README |
-| 31 | FRM 2606.29150 | vs EqR peak, Sudoku-Extreme | 98.7% at 44× fewer inference FLOPs | inference FLOPs | abs+README |
+| 31 | FRM 2606.29150 | vs EqR peak, Sudoku-Extreme | 98.7% at 44× fewer inference FLOPs | inference FLOPs | abs (cluster summaries only; FRM note lacks it) |
 | 32 | CMM 2603.22871 | 5M CMM vs 5M TRM, Sudoku | 93.7 vs 87.4 | params | abs |
 | 33 | PTRM 2605.19943 | TRM vs TRM + K rollouts | 87.4 → 98.75 | same weights; inference not matched | abs |
 | 34 | CGAR 2511.08653 | depth curriculum vs fixed-depth TRM | 86.02 vs 86.65 at 1.71× less training time | train wall-clock | abs |
 
 **Pattern across the table.**
-- The rows that match **inference FLOPs** are mostly 8, 12, 17, 19, 21, 22 and 31.
+- The rows that match **inference FLOPs** are mostly 12, 17, 19, 21, 22 and 31 (plus row 8 only via LoopMDM's unquantified "comparable per-step compute" claim).
 - Among the clearly matched LM rows, only LoopMoE (22) is a clean looped win, and it is small (~1 pt).
 - Rows 17, 19 and 21 are ties or losses for looping. Row 12 compares against another diffusion model, not AR. Row 31 is a puzzle task.
 - The large looped wins (rows 10, 26, 29, 33) are matched on parameters or the same weights, not on inference compute.

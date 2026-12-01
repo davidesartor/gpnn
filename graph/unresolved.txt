@@ -1,0 +1,12 @@
+# Names mentioned in Relations sections that were NOT mapped to an id
+# format: note_id <TAB> name <TAB> reason <TAB> clause (truncated)
+2210.02747	CNFs	generic concept	builds on CNFs, diffusion (inferred, reviewer)
+2505.18948	looped transformers	generic concept	Svete & Sabharwal [2510.13117] reuse padded looped transformers as the equivalent of masked diffusion models (stated in 
+2510.13117	looped transformers	generic concept	links diffusion steps to looped transformers (stated)
+2602.16813	ReDi	no note, no id given (codebase)	builds on 2406.07507 / flow maps (Boffi co-author; inferred), Duo and ReDi codebases (stated in README)
+2602.21185	ReMDM	no note, no id given	generalizes ReMDM (stated)
+2605.07721	BeNice	Parcae "BeNice!" variant: not a separate paper	same goal as Ouro last-loop KV sharing and Parcae BeNice! and 2610.06833 terminal-KV (inferred).
+2605.12466	DEQ	Deep Equilibrium Models (Bai et al. 2019): no note, no id given	builds on DEQ (stated)
+2605.26106	looped transformers	generic concept	extends looped transformers (Huginn/Ouro line) to MDMs (stated in snippet: "first application of looped transformers to 
+2605.31215	DEQ	Deep Equilibrium Models (Bai et al. 2019): no note, no id given	builds on DEQ (inferred, reviewer) and DEQ-diffusion 2210.12867 (inferred, reviewer)
+2610.25004	UpLoop	ambiguous: 2610.25004 and 2610.41720 share the name	Not the same paper as 2610.41720 (also "UpLoop").

@@ -1,0 +1,266 @@
+citing_id,cited_id,relation,edge_source,context_snippet
+1807.03819,1603.08983,builds_on,stated,Used by the Universal Transformer [1807.03819] (stated in third-party README).
+2107.05407,1603.08983,builds_on,reviewer-inferred,Ancestor of PonderNet [2107.05407] and of later looped-LM exit gates (inferred).
+2207.07061,deebert-acl2020,other,reviewer-inferred,Related to DeeBERT (deebert-acl2020) and the depth-adaptive transformer (elbayad2020-depth-adaptive) (inferred).
+2207.07061,elbayad2020-depth-adaptive,other,reviewer-inferred,Related to DeeBERT (deebert-acl2020) and the depth-adaptive transformer (elbayad2020-depth-adaptive) (inferred).
+2209.03003,2209.15571,other,reviewer-inferred,"parallel to 2210.02747 and 2209.15571 (inferred, reviewer)"
+2209.03003,2210.02747,other,reviewer-inferred,"parallel to 2210.02747 and 2209.15571 (inferred, reviewer)"
+2210.02747,2209.15571,other,reviewer-inferred,"parallel to 2209.03003 rectified flow and 2209.15571 stochastic interpolants (inferred, reviewer)"
+2212.11972,2208.04202,builds_on,reviewer-inferred,"ancestor of RIN latent self-conditioning 2212.11972 (same last author; inferred), Loopholing 2510.19304 (stated in snippet), FRM 2606.29150, SC-FMLM 2..."
+2303.08797,2209.03003,other,stated,"connects to score diffusion, stochastic localisation, rectified flow (stated in snippet)"
+2303.08797,2209.15571,extends,reviewer-inferred,"extended by 2303.08797 (JMLR unifying framework; inferred, reviewer)"
+2305.08379,2211.15089,builds_on,reviewer-inferred,"self-conditioning idea reused in TESS (2305.08379) and SCMDM [2604.26985] (inferred, reviewer)."
+2311.12424,2301.13196,builds_on,reviewer-inferred,"theory ancestor of 2311.12424 (Yang et al. share authors Lee, Papailiopoulos) (inferred, reviewer)."
+2401.08639,2210.12867,extends,stated,"follow-up ""One-Step Diffusion Distillation via Deep Equilibrium Models"" (2401.08639, Generative Equilibrium Transformer) (stated in snippet)"
+2403.16995,2209.03003,builds_on,reviewer-inferred,"LF ""Language Rectified Flow"" 2403.16995 applies it to text (from Awesome list; content not read)."
+2406.04329,2310.16834,builds_on,reviewer-inferred,"precursor of MDLM [2406.07524] and MD4 [2406.04329] which simplify the masked case (inferred, reviewer)"
+2406.04329,2406.07524,other,reviewer-inferred,"concurrent with and largely equivalent objective to MDLM [2406.07524] (inferred, reviewer)."
+2406.07507,2209.15571,builds_on,stated,"basis for flow-map matching 2406.07507 (stated in title of 2406.07507 v2 ""with stochastic interpolants"")"
+2406.07507,2303.08797,builds_on,stated,builds on 2209.15571/2303.08797 (stated in v2 title)
+2406.07524,2310.16834,compares_to,stated,MDLM README benchmarks sampling time against SEDD (stated in README).
+2407.15595,2210.02747,extends,reviewer-inferred,"generalised to discrete state spaces by 2407.15595 and 2412.03487 (same FAIR group; inferred, reviewer)"
+2407.15595,2402.04997,other,reviewer-inferred,"parallel to 2407.15595 (inferred, reviewer)"
+2409.15647,2311.12424,builds_on,reviewer-inferred,precursor to 2409.15647 (shared author K. Lee; inferred).
+2410.12557,2406.07507,other,reviewer-inferred,"flow-map family with 2406.07507 (inferred, reviewer)"
+2412.03487,2210.02747,extends,reviewer-inferred,"generalised to discrete state spaces by 2407.15595 and 2412.03487 (same FAIR group; inferred, reviewer)"
+2412.03487,2402.04997,extends,reviewer-inferred,"generalised by 2412.03487 (inferred, reviewer)"
+2412.03487,2407.15595,extends,reviewer-inferred,"followed by 2412.03487 (same group, inferred)"
+2502.05171,1807.03819,builds_on,reviewer-inferred,"ancestor of all weight-tied LM work in this cluster, e.g. 2502.05171, 2510.25741, 2507.10524 (inferred, reviewer)"
+2502.09622,2502.09992,other,reviewer-inferred,consistent with LLaDA README (best at steps = length) [2502.09992] (inferred)
+2502.09992,2406.04329,builds_on,reviewer-inferred,"builds on MDLM/MD4-style masked diffusion [2406.07524, 2406.04329] and Nie et al. scaling [2410.18514] (inferred, reviewer)"
+2502.09992,2406.07524,builds_on,reviewer-inferred,"builds on MDLM/MD4-style masked diffusion [2406.07524, 2406.04329] and Nie et al. scaling [2410.18514] (inferred, reviewer)"
+2502.09992,2410.18514,builds_on,reviewer-inferred,"builds on MDLM/MD4-style masked diffusion [2406.07524, 2406.04329] and Nie et al. scaling [2410.18514] (inferred, reviewer)"
+2502.17416,2502.05171,other,reviewer-inferred,"theory complement to 2502.05171 and 2510.25741 (inferred, reviewer)"
+2503.03961,2310.07923,compares_to,reviewer-inferred,Baseline that 2503.03961 compares depth against (inferred).
+2503.09573,2406.07524,builds_on,stated,builds on MDLM [2406.07524] (README uses MDLM baseline checkpoints; stated)
+2505.12514,2412.06769,builds_on,stated,Theory for Coconut [2412.06769] (stated).
+2505.13447,2406.07507,other,reviewer-inferred,"flow-map/average-velocity family with 2406.07507, 2410.12557 (inferred, reviewer)"
+2505.13447,2410.12557,other,reviewer-inferred,"flow-map/average-velocity family with 2406.07507, 2410.12557 (inferred, reviewer)"
+2505.18825,2406.07507,extends,stated,followed by 2505.18825 (stated in snippet)
+2505.18948,2503.03961,extends,stated,Extends 2503.03961 (stated in snippet as companion work).
+2505.19245,2310.07923,compares_to,reviewer-inferred,"CoT side of the CoT-vs-loop separations in 2505.19245, 2509.25239, 2605.30757 and 2610.25998 (inferred, reviewer)."
+2505.19245,2502.17416,contradicts,reviewer-inferred,"Qualifies the claim attributed to Saunshi et al. [2502.17416] that loops can simulate CoT steps, since that holds for deterministic CoT only (inferred..."
+2505.23648,2505.12514,other,reviewer-inferred,Related to the superposition view of continuous thought [2505.12514] (inferred).
+2506.01928,2406.07524,builds_on,reviewer-inferred,"basis for Block diffusion [2503.09573], Duo [2506.10892], Eso-LM [2506.01928] (inferred, reviewer; same group)."
+2506.01928,2503.09573,other,reviewer-inferred,alternative to block diffusion [2503.09573] (inferred).
+2506.10892,2406.07524,builds_on,reviewer-inferred,"basis for Block diffusion [2503.09573], Duo [2506.10892], Eso-LM [2506.01928] (inferred, reviewer; same group)."
+2506.17298,gemini-diffusion,other,stated,"commercial counterpart of Gemini Diffusion [gemini-diffusion], Seed Diffusion [2508.02193] (Seed claims to beat Mercury on speed-quality Pareto; state..."
+2507.02199,2502.05171,other,stated,analyzes 2502.05171 (stated)
+2507.10524,1807.03819,builds_on,reviewer-inferred,"ancestor of all weight-tied LM work in this cluster, e.g. 2502.05171, 2510.25741, 2507.10524 (inferred, reviewer)"
+2507.10524,2207.07061,builds_on,stated,Motivates Mixture-of-Recursions [2507.10524] (stated in MoR README).
+2507.10524,2404.02258,builds_on,reviewer-inferred,precursor of token-level recursion routing in MoR [2507.10524] (inferred).
+2507.10524,2410.20672,builds_on,reviewer-inferred,"precursor to 2507.10524 (inferred, shared first author)"
+2507.12549,2502.09622,other,reviewer-inferred,complements Svete & Sabharwal [2510.13117] and Serial Scaling Hypothesis [2507.12549] (inferred)
+2507.12549,liu2025-perfect-diffusion-tc0,builds_on,stated,"Precursor/companion of 2507.12549 (stated: ""This essay has a companion paper on arXiv""; shared author)."
+2507.15857,2410.18514,other,stated,"cited as ""up to 16x more compute"" by Prabhudesai et al. [2507.15857] (stated in snippet)"
+2508.02193,2503.09573,builds_on,reviewer-inferred,"...2510.06303], LLaDA2.0 [2512.15745] (block-level WSD), Seed Diffusion [2508.02193], DiffusionGemma [2608.00146] (256-token canvases chained autoregress..."
+2508.02193,2506.17298,compares_to,stated,"...l counterpart of Gemini Diffusion [gemini-diffusion], Seed Diffusion [2508.02193] (Seed claims to beat Mercury on speed-quality Pareto; stated in snip..."
+2508.02193,gemini-diffusion,compares_to,stated,competitor to Mercury [2506.17298] and Gemini Diffusion [gemini-diffusion] (stated)
+2508.15487,2502.09992,compares_to,reviewer-inferred,compared against LLaDA [2502.09992] (inferred)
+2509.23365,2505.12514,extends,stated,"Follow-up on training dynamics: 2509.23365 ""Emergence of Superposition"" (title in the Awesome-Latent-CoT listing)."
+2509.25239,2310.07923,compares_to,reviewer-inferred,"CoT side of the CoT-vs-loop separations in 2505.19245, 2509.25239, 2605.30757 and 2610.25998 (inferred, reviewer)."
+2509.25239,2412.06769,builds_on,reviewer-inferred,The latent-thought side in 2509.25239 (inferred).
+2509.25239,2505.19245,extends,stated,Superseded by 2509.25239 (stated in snippet).
+2510.00355,2506.21734,contradicts,stated,"critiqued by 2510.00355, arcprize-hrm-analysis, 2601.10679 (stated in snippets)."
+2510.04071,2507.15857,contradicts,stated,Companion 2510.04071 attributes the effect to token dropout and says AR with dropout/weight decay behaves similarly (snippet) - a partial challenge.
+2510.04871,2506.21734,extends,stated,extended by 2510.04871 TRM (stated in snippet).
+2510.04871,arcprize-hrm-analysis,other,stated,Cited by 2510.04871 as motivation (stated in snippet).
+2510.06303,2410.18514,other,stated,SDAR [2510.06303] likewise says AR is substantially more compute-efficient (stated in snippet).
+2510.06303,2503.09573,builds_on,reviewer-inferred,"The block design reappears in SDAR [2510.06303], LLaDA2.0 [2512.15745] (block-level WSD), Seed Diffusion [2508.02193], DiffusionGemma [2608.00146] (25..."
+2510.13117,2502.09622,other,reviewer-inferred,complements Svete & Sabharwal [2510.13117] and Serial Scaling Hypothesis [2507.12549] (inferred)
+2510.13117,2505.18948,builds_on,stated,Svete & Sabharwal [2510.13117] reuse padded looped transformers as the equivalent of masked diffusion models (stated in that note's snippet).
+2510.13117,liu2025-perfect-diffusion-tc0,contradicts,reviewer-inferred,"Its discrete-diffusion conjecture is in tension with Svete & Sabharwal [2510.13117]: MDMs with log N steps recognize regular languages (inferred, reviewer)."
+2510.19304,2208.04202,builds_on,stated,"...self-conditioning 2212.11972 (same last author; inferred), Loopholing 2510.19304 (stated in snippet), FRM 2606.29150, SC-FMLM 2607.00714 (inferred)...."
+2510.19304,2212.11972,builds_on,reviewer-inferred,"precursor of Loopholing 2510.19304, CSRR 2611.32416, Looped Flows 2609.11801 stateful denoiser (inferred)."
+2510.25741,1807.03819,builds_on,reviewer-inferred,"ancestor of all weight-tied LM work in this cluster, e.g. 2502.05171, 2510.25741, 2507.10524 (inferred, reviewer)"
+2510.25741,2502.17416,other,reviewer-inferred,"theory complement to 2502.05171 and 2510.25741 (inferred, reviewer)"
+2511.02886,2510.04871,builds_on,stated,"Base for 2609.11801, 2605.19943, 2605.19376, 2605.21488, 2606.18206, 2604.18839, 2511.08653, 2511.02886 (stated in respective snippets/READMEs)."
+2511.03276,2507.15857,other,reviewer-inferred,agrees with Ni et al. [2511.03276]
+2511.07384,2410.20672,other,reviewer-inferred,related to 2511.07384 (both convert pretrained models; inferred).
+2511.07384,2502.05171,builds_on,stated,its modeling code is reused by 2511.07384 (stated in README: conversion downloads Huginn-0125)
+2511.08653,2510.04871,builds_on,stated,"Base for 2609.11801, 2605.19943, 2605.19376, 2605.21488, 2606.18206, 2604.18839, 2511.08653, 2511.02886 (stated in respective snippets/READMEs)."
+2511.21581,2107.05407,builds_on,reviewer-inferred,Applies learned halting [2107.05407 lineage] to Coconut-style latent thought [2412.06769] (inferred).
+2511.21581,2412.06769,builds_on,reviewer-inferred,Halting of latent thought is learned in 2511.21581 (inferred).
+2512.10858,2406.07524,contradicts,reviewer-inferred,"Contrasts with the ""masked is best"" view in MDLM/LLaDA line (inferred)."
+2512.10858,2502.09992,contradicts,reviewer-inferred,"Contrasts with the ""masked is best"" view in MDLM/LLaDA line (inferred)."
+2512.11847,2510.04871,contradicts,stated,critiques 2510.04871 (stated)
+2512.11847,arcprize-hrm-analysis,other,reviewer-inferred,"Agrees with arcprize-hrm-analysis on test-time compute and conditioning (inferred, reviewer)."
+2512.15745,2502.09992,builds_on,reviewer-inferred,"builds on LLaDA [2502.09992] naming and block diffusion [2503.09573] (inferred, reviewer)"
+2512.15745,2503.09573,builds_on,reviewer-inferred,"The block design reappears in SDAR [2510.06303], LLaDA2.0 [2512.15745] (block-level WSD), Seed Diffusion [2508.02193], DiffusionGemma [2608.00146] (25..."
+2512.15745,2510.06303,other,reviewer-inferred,same conversion approach as LLaDA2.0 [2512.15745] (inferred)
+2512.25014,2502.09622,other,stated,more positive counterpart Jiang et al. [2512.25014] (stated in snippet as related).
+2512.25014,2507.12549,contradicts,reviewer-inferred,"contrasts 2507.12549 (inferred, reviewer)."
+2601.10679,2506.21734,contradicts,stated,"critiqued by 2510.00355, arcprize-hrm-analysis, 2601.10679 (stated in snippets)."
+2601.10679,2510.00355,other,stated,Cited by 2601.10679 (stated in snippet).
+2602.01148,2509.25239,other,reviewer-inferred,likely related to 2509.25239 and 2605.30757 (inferred).
+2602.12233,2406.07507,builds_on,reviewer-inferred,"builds on flow maps 2406.07507/2505.18825 (inferred, reviewer)."
+2602.12233,2505.18825,builds_on,reviewer-inferred,"builds on flow maps 2406.07507/2505.18825 (inferred, reviewer)."
+2602.12233,2602.16813,other,stated,parallel to 2602.16813 and 2604.09784 (stated in 2605.07820 snippet as the CFM line)
+2602.15014,2406.07524,extends,stated,"extends Duo [2506.10892], Duo II [2602.21185], Eso-LM [2506.01928], MDLM [2406.07524] (stated in README)"
+2602.15014,2410.18514,compares_to,reviewer-inferred,Compare Nie et al. [2410.18514] 16x AR gap (inferred).
+2602.15014,2506.01928,compares_to,stated,included in scaling study 2602.15014 (stated in README of that repo)
+2602.15014,2506.10892,extends,stated,extended by Duo II [2602.21185] and scaled in 2602.15014 (stated in README)
+2602.15014,2512.10858,other,reviewer-inferred,"complements/partly agrees with 2602.15014 (uniform competitive) (inferred, reviewer)"
+2602.15014,2602.21185,extends,stated,"extends Duo [2506.10892], Duo II [2602.21185], Eso-LM [2506.01928], MDLM [2406.07524] (stated in README)"
+2602.16813,2210.02747,builds_on,reviewer-inferred,"continuous-FM basis of FLM 2602.16813 (inferred, reviewer)."
+2602.16813,2402.04997,compares_to,stated,"contrasts with discrete diffusion 2402.04997/2407.15595 (stated: ""unavailable to discrete methods"")."
+2602.16813,2406.07507,builds_on,reviewer-inferred,"flow-map toolkit used by FMLM 2602.16813 (Boffi is co-author; link inferred, reviewer), Discrete Flow Maps 2604.09784 (Albergo/Vanden-Eijnden co-authors)."
+2602.16813,2407.15595,compares_to,stated,"contrasts with discrete diffusion 2402.04997/2407.15595 (stated: ""unavailable to discrete methods"")."
+2602.16813,2506.10892,builds_on,stated,"builds on 2406.07507 / flow maps (Boffi co-author; inferred), Duo and ReDi codebases (stated in README)"
+2602.21185,2506.10892,extends,stated,extended by Duo II [2602.21185] and scaled in 2602.15014 (stated in README)
+2602.23225,2502.09622,other,reviewer-inferred,Consistent with Feng et al. SER bound [2502.09622] (inferred).
+2602.23225,2510.09544,other,stated,"...Order in MDLMs"" (58 benchmarks; separates order from parallelism) and 2510.09544 (parallel decoding conflicts with CoT, ~2x decoding steps in long CoT..."
+2602.23225,2601.15593,other,stated,"related to 2601.15593 ""Parallelism and Generation Order in MDLMs"" (58 benchmarks; separates order from parallelism) and 2510.09544 (parallel decoding ..."
+2603.01331,2510.19304,other,reviewer-inferred,"same family as CSRR 2611.32416, Loopholing 2510.19304 (inferred)."
+2603.01914,2505.20674,other,reviewer-inferred,same group as 2505.20674 and 2603.02023 (inferred).
+2603.01914,2603.02023,other,reviewer-inferred,same group as 2505.20674 and 2603.02023 (inferred).
+2603.02023,2505.20674,extends,reviewer-inferred,follow-up of 2505.20674 (inferred from title and shared authors).
+2603.22075,2507.15857,other,reviewer-inferred,consistent with data-constrained results [2507.15857] (inferred).
+2603.22871,2506.21734,extends,stated,extends 2506.21734 and 2510.04871 (stated as baselines)
+2603.22871,2510.04871,extends,stated,extends 2506.21734 and 2510.04871 (stated as baselines)
+2604.09784,2406.07507,builds_on,reviewer-inferred,"flow-map toolkit used by FMLM 2602.16813 (Boffi is co-author; link inferred, reviewer), Discrete Flow Maps 2604.09784 (Albergo/Vanden-Eijnden co-authors)."
+2604.09784,2602.12233,other,stated,parallel to 2602.16813 and 2604.09784 (stated in 2605.07820 snippet as the CFM line)
+2604.09784,2602.16813,other,stated,parallel to 2602.12233 and 2602.16813 (stated in 2605.07820/GSF snippets as related work).
+2604.11748,2211.15089,other,reviewer-inferred,"continuous-diffusion lineage from 2211.15089 (inferred, reviewer)."
+2604.11791,2605.26733,other,reviewer-inferred,"related to 2605.26733 and 2608.18222 (fixed-point view of test-time depth; inferred, reviewer)"
+2604.12946,2502.05171,builds_on,reviewer-inferred,stabilizes 2502.05171-style injection (inferred)
+2604.12946,2604.21106,other,stated,complementary to 2604.21106 (stated in its snippet).
+2604.18839,2510.04871,builds_on,stated,"Base for 2609.11801, 2605.19943, 2605.19376, 2605.21488, 2606.18206, 2604.18839, 2511.08653, 2511.02886 (stated in respective snippets/READMEs)."
+2604.21106,2604.21254,other,stated,2604.21106 v2 finds hyperconnections raise φ from 0.46 to 0.65 (stated there) — independent support (inferred).
+2604.21999,2506.21734,compares_to,stated,contrasts with 2510.04871 and 2506.21734 (stated)
+2604.21999,2510.04871,compares_to,stated,contrasts with 2510.04871 and 2506.21734 (stated)
+2604.26985,2211.15089,builds_on,reviewer-inferred,"self-conditioning idea reused in TESS (2305.08379) and SCMDM [2604.26985] (inferred, reviewer)."
+2604.26985,2510.13117,builds_on,reviewer-inferred,"The ""text bottleneck between steps"" motivates carried latent state/self-conditioning [2604.26985] and looped diffusion work (inferred, reviewer)."
+2605.07721,2510.25741,extends,stated,"extended/retested by 2610.00673, 2610.23036, 2605.26733 (uses Ouro-1.4B as base), 2605.07721 (fine-tunes from Ouro) (stated in snippets)."
+2605.07721,2604.12946,other,reviewer-inferred,same goal as Ouro last-loop KV sharing and Parcae BeNice! and 2610.06833 terminal-KV (inferred).
+2605.07820,2602.12233,extends,stated,scaled by 2605.07820 (stated)
+2605.09165,2606.04438,other,reviewer-inferred,"consistent with 2607.16051, 2606.04438, and 2610.23036 MoE results (inferred)."
+2605.11125,2602.16813,compares_to,reviewer-inferred,"compares to FLM 2602.16813 (inferred, reviewer)"
+2605.12466,2605.21488,other,reviewer-inferred,Related to 2605.21488 and 2606.18206 (inferred).
+2605.12466,2606.18206,other,reviewer-inferred,Related to 2605.21488 and 2606.18206 (inferred).
+2605.18797,2604.12946,other,reviewer-inferred,same problem as 2604.12946 (residual explosion) (inferred).
+2605.19376,2510.04871,builds_on,stated,"Base for 2609.11801, 2605.19943, 2605.19376, 2605.21488, 2606.18206, 2604.18839, 2511.08653, 2511.02886 (stated in respective snippets/READMEs)."
+2605.19376,2605.19943,other,reviewer-inferred,Parallel to 2605.19943 PTRM (stochastic rollouts) (inferred).
+2605.19943,2510.04871,builds_on,stated,"Base for 2609.11801, 2605.19943, 2605.19376, 2605.21488, 2606.18206, 2604.18839, 2511.08653, 2511.02886 (stated in respective snippets/READMEs)."
+2605.19943,2601.10679,other,reviewer-inferred,"Parallels 2605.19943 PTRM and 2605.21488 EqR (multiple trajectories escape bad attractors) (inferred, reviewer)."
+2605.19943,2605.21488,other,reviewer-inferred,"Parallel to 2601.10679 (Augmented HRM guesses), 2605.21488 (breadth restarts) and 2607.10128 (energy selection) (inferred)."
+2605.19943,iclr26-trm-attractor-landscape,builds_on,reviewer-inferred,agrees with 2601.10679 (HRM guessing / attractors) and motivates 2605.19943 and 2605.21488 (inferred).
+2605.21488,2506.21734,builds_on,stated,"builds on 2510.04871 and 2506.21734 (baselines, stated)"
+2605.21488,2510.04871,builds_on,stated,"Base for 2609.11801, 2605.19943, 2605.19376, 2605.21488, 2606.18206, 2604.18839, 2511.08653, 2511.02886 (stated in respective snippets/READMEs)."
+2605.21488,2601.10679,other,reviewer-inferred,"Parallels 2605.19943 PTRM and 2605.21488 EqR (multiple trajectories escape bad attractors) (inferred, reviewer)."
+2605.21488,2603.22871,other,reviewer-inferred,"Shares the fixed-point/attractor framing with 2605.21488 and 2606.18206 (inferred, reviewer)."
+2605.21488,2606.18206,other,reviewer-inferred,Related to 2605.12466 and 2606.18206 (inferred).
+2605.21488,iclr26-trm-attractor-landscape,builds_on,reviewer-inferred,agrees with 2601.10679 (HRM guessing / attractors) and motivates 2605.19943 and 2605.21488 (inferred).
+2605.26106,2502.05171,extends,stated,"extends looped transformers (Huginn/Ouro line) to MDMs (stated in snippet: ""first application of looped transformers to masked diffusion LMs"")"
+2605.26106,2510.25741,extends,stated,"extends looped transformers (Huginn/Ouro line) to MDMs (stated in snippet: ""first application of looped transformers to masked diffusion LMs"")"
+2605.26733,2510.25741,extends,stated,"extended/retested by 2610.00673, 2610.23036, 2605.26733 (uses Ouro-1.4B as base), 2605.07721 (fine-tunes from Ouro) (stated in snippets)."
+2605.30757,2310.07923,compares_to,reviewer-inferred,"CoT side of the CoT-vs-loop separations in 2505.19245, 2509.25239, 2605.30757 and 2610.25998 (inferred, reviewer)."
+2605.30757,2509.25239,extends,reviewer-inferred,Refines 2509.25239 by adding memory as a resource (inferred).
+2605.30757,2602.01148,other,reviewer-inferred,likely related to 2509.25239 and 2605.30757 (inferred).
+2605.30757,2604.21999,other,reviewer-inferred,"Empirical companion: ""Universal Transformers Need Memory"" [2604.21999] (inferred, reviewer)."
+2605.31215,2210.12867,builds_on,reviewer-inferred,"builds on DEQ (inferred, reviewer) and DEQ-diffusion 2210.12867 (inferred, reviewer)"
+2605.31215,2212.11972,other,reviewer-inferred,"3SR is a carried-state mechanism like RIN latent self-conditioning 2212.11972 (inferred, reviewer)."
+2606.04438,2607.16051,other,reviewer-inferred,"consistent with 2605.09165, 2607.16051 (inferred)."
+2606.08357,2606.29150,other,reviewer-inferred,"related to Fixed-Point Forcing in FRM 2606.29150 (inferred, reviewer — both train on own inference states)"
+2606.18022,2605.26106,compares_to,stated,"Unlike LoopMDM, loops the whole denoiser rather than a sub-block (snippet)."
+2606.18206,2510.04871,builds_on,stated,"Base for 2609.11801, 2605.19943, 2605.19376, 2605.21488, 2606.18206, 2604.18839, 2511.08653, 2511.02886 (stated in respective snippets/READMEs)."
+2606.18206,2603.22871,other,reviewer-inferred,"Shares the fixed-point/attractor framing with 2605.21488 and 2606.18206 (inferred, reviewer)."
+2606.23567,2502.06768,extends,reviewer-inferred,"follow-up ""Scheduling Thoughts"" (2606.23567) learns the order"
+2606.24773,2602.16813,extends,stated,"extended by 2606.24773 (FMLM+), 2607.00714 (FMLM*), 2610.42018 (aFMLM), 2610.28559 (Lafa) (stated in their snippets/README)"
+2606.27617,2209.15571,builds_on,stated,MLFM 2606.27617 uses a stochastic interpolant over masked sequences (stated in snippet).
+2606.27617,2602.16813,other,reviewer-inferred,"bridges masked diffusion and FLM 2602.16813 (inferred, reviewer)."
+2606.29150,2208.04202,builds_on,reviewer-inferred,"...ast author; inferred), Loopholing 2510.19304 (stated in snippet), FRM 2606.29150, SC-FMLM 2607.00714 (inferred)...."
+2606.29150,2510.00355,other,reviewer-inferred,"Conceptual bridge to diffusion / consistency models, relating to 2609.11801 and 2606.29150 (inferred, reviewer)."
+2606.29150,2605.21488,compares_to,stated,Baseline for 2606.29150 (stated there)
+2606.29150,2607.00714,other,reviewer-inferred,"related to Looped Flows 2609.11801 and SC-FMLM 2607.00714 (inferred, reviewer)"
+2607.00714,2208.04202,builds_on,reviewer-inferred,"...), Loopholing 2510.19304 (stated in snippet), FRM 2606.29150, SC-FMLM 2607.00714 (inferred)...."
+2607.00714,2407.15595,compares_to,reviewer-inferred,"""DFM"" baselines in FMLM* README (Self-conditioned FMLM) likely refer to discrete flow maps or this (ambiguous; reviewer)."
+2607.00714,2602.16813,extends,stated,"extended by 2606.24773 (FMLM+), 2607.00714 (FMLM*), 2610.42018 (aFMLM), 2610.28559 (Lafa) (stated in their snippets/README)"
+2607.00714,2605.10938,builds_on,stated,teacher for 2607.00714 (stated in README)
+2607.05722,2510.06303,other,reviewer-inferred,AR/diffusion hybrid like SDAR [2510.06303] (inferred).
+2607.10128,2605.19943,other,reviewer-inferred,"Parallel to 2601.10679 (Augmented HRM guesses), 2605.21488 (breadth restarts) and 2607.10128 (energy selection) (inferred)."
+2607.10128,2605.21488,other,reviewer-inferred,parallels 2605.19943 PTRM (Q-head selection) and 2605.21488 (convergence selection) (inferred)
+2607.13031,2507.12549,extends,reviewer-inferred,"Extends 2507.12549 to video (inferred from shared authors and topic; snippet says ""follow-up"")."
+2607.16051,2502.05171,compares_to,stated,contrasts model-loop of 2510.25741 / 2502.05171 (stated in snippets)
+2607.16051,2510.25741,compares_to,stated,contrasts model-loop of 2510.25741 / 2502.05171 (stated in snippets)
+2607.16051,2605.09165,other,reviewer-inferred,"consistent with 2607.16051, 2606.04438, and 2610.23036 MoE results (inferred)."
+2608.00146,2503.09573,builds_on,reviewer-inferred,"...5745] (block-level WSD), Seed Diffusion [2508.02193], DiffusionGemma [2608.00146] (256-token canvases chained autoregressively) (inferred, reviewer fr..."
+2608.00146,2506.10892,builds_on,reviewer-inferred,uniform noise later used by DiffusionGemma [2608.00146] (stated in Google explainer snippet that it is uniform-state; link to Duo inferred).
+2608.00146,2512.15745,other,reviewer-inferred,same conversion strategy as SDAR [2510.06303] and DiffusionGemma [2608.00146] (inferred).
+2608.00146,gemini-diffusion,extends,stated,successor of Gemini Diffusion research [gemini-diffusion] (stated in Google blog snippet).
+2608.11233,2511.07384,extends,stated,"extended by 2608.11233 (stated in snippet: ""closest precedent"")"
+2608.18222,2604.11791,other,reviewer-inferred,"related to 2605.26733 and 2608.18222 (fixed-point view of test-time depth; inferred, reviewer)"
+2608.18222,2605.26733,other,reviewer-inferred,"related to 2608.18222, 2604.11791 (inferred)."
+2608.22244,2604.11748,extends,stated,improved at few steps by 2608.22244 (stated)
+2608.22244,2605.10938,extends,stated,improved by 2608.22244 (stated).
+2608.22244,2607.00714,other,reviewer-inferred,"complements 2607.00714's fixed-point view of self-conditioning (inferred, reviewer)."
+2609.11801,2212.11972,builds_on,reviewer-inferred,"precursor of Loopholing 2510.19304, CSRR 2611.32416, Looped Flows 2609.11801 stateful denoiser (inferred)."
+2609.11801,2510.00355,other,reviewer-inferred,"Conceptual bridge to diffusion / consistency models, relating to 2609.11801 and 2606.29150 (inferred, reviewer)."
+2609.11801,2510.04871,builds_on,stated,"Base for 2609.11801, 2605.19943, 2605.19376, 2605.21488, 2606.18206, 2604.18839, 2511.08653, 2511.02886 (stated in respective snippets/READMEs)."
+2609.11801,2604.18839,compares_to,reviewer-inferred,compare DRM 2604.18839 (inferred).
+2609.11801,2606.29150,other,reviewer-inferred,"related to Looped Flows 2609.11801 and SC-FMLM 2607.00714 (inferred, reviewer)"
+2609.16372,2603.01331,builds_on,stated,described as concurrent recurrent-memory approach by Register Tokens 2609.16372 (stated in snippet)
+2609.33947,2506.10892,contradicts,reviewer-inferred,"undercuts few-step comparisons used to motivate distillation (Duo DCD [2506.10892]) and flow maps (inferred, reviewer)"
+2609.39967,2512.11847,other,reviewer-inferred,consistent with 2606.18206 (stabilization) and 2512.11847 (shallow effective recursion on ARC) (inferred).
+2609.39967,2606.18206,other,reviewer-inferred,consistent with 2606.18206 (stabilization) and 2512.11847 (shallow effective recursion on ARC) (inferred).
+2609.40305,2610.04198,other,reviewer-inferred,deep supervision like ALoDLM 2610.04198 (inferred).
+2609.40305,2610.05538,other,reviewer-inferred,parallels LiFT 2610.05538 (inferred)
+2610.00497,2209.03003,builds_on,reviewer-inferred,"straight-path idea reused by Gumbel Straight Flow 2610.00497 (stated in GSF snippet as ""straight paths""; link to RF inferred, reviewer)"
+2610.00497,2412.17153,other,stated,related to Distilled Decoding 2412.17153 (stated in snippet) and FMLM 2602.16813 (cited).
+2610.00497,2602.16813,other,stated,related to Distilled Decoding 2412.17153 (stated in snippet) and FMLM 2602.16813 (cited).
+2610.00673,2510.25741,extends,stated,"extended/retested by 2610.00673, 2610.23036, 2605.26733 (uses Ouro-1.4B as base), 2605.07721 (fine-tunes from Ouro) (stated in snippets)."
+2610.00673,2610.25004,other,stated,cites 2610.25004 (stated in snippet).
+2610.04198,2107.05407,other,reviewer-inferred,"Its halting distribution and KL prior reappear in Ouro-style entropy-regularized exits and in ALoDLM's geometric prior (per the older draft; inferred,..."
+2610.04198,2605.26106,compares_to,reviewer-inferred,"compare LoopMDM 2605.26106, Looped UDLM 2610.30066 (inferred)."
+2610.04198,2610.30066,compares_to,reviewer-inferred,"compare LoopMDM 2605.26106, Looped UDLM 2610.30066 (inferred)."
+2610.05538,2609.11801,other,reviewer-inferred,"per-loop interpolation target is a local loss analogous to Looped Flows 2609.11801 (inferred, reviewer)."
+2610.06666,2510.04573,other,stated,"latent-reasoning line (LaDiR 2510.04573, stated as related in search)."
+2610.06833,2502.05171,other,stated,analyzes 2502.05171 normalization (stated).
+2610.06833,2604.11791,other,reviewer-inferred,2610.06833 (fixed points; inferred).
+2610.06833,2605.07721,other,reviewer-inferred,same goal as Ouro last-loop KV sharing and Parcae BeNice! and 2610.06833 terminal-KV (inferred).
+2610.06833,2605.26733,other,stated,cited by 2610.06833 (stated)
+2610.06833,2610.23036,other,stated,sibling of 2610.23036 (stated)
+2610.09416,2602.16813,other,reviewer-inferred,supports FLM's superposition argument 2602.16813 (inferred).
+2610.09416,2610.09759,other,reviewer-inferred,companion to Unrolled Flow Models 2610.09759 (same authors)
+2610.09759,2503.03961,other,reviewer-inferred,"Consistent with the 2610.09759 reachability construction, where integration steps grow with distance (inferred, reviewer)."
+2610.09759,2505.12514,other,reviewer-inferred,"...y problem and 2-layer scale as the Unrolled Flow Models construction [2610.09759], where Euler steps play the role of continuous thoughts (inferred, r..."
+2610.09759,2507.12549,contradicts,reviewer-inferred,"in tension with 2610.09759's reachability construction (inferred, reviewer; see that note)."
+2610.09759,2605.11125,other,reviewer-inferred,"sphere projection idea echoed by Unrolled Flow Models' latent retraction onto a sphere 2610.09759 (inferred, reviewer)"
+2610.09759,2606.29150,other,reviewer-inferred,Related to 2609.11801 and 2606.29150 (inferred).
+2610.09759,2609.11801,other,reviewer-inferred,Related to 2609.11801 and 2606.29150 (inferred).
+2610.09759,liu2025-perfect-diffusion-tc0,other,reviewer-inferred,"Its ""bad diffusion"" side covers the construction in 2610.09759 (inferred, reviewer; see clusters/D-theory.md)."
+2610.19628,2606.29150,other,reviewer-inferred,"theoretical counterpart to 2607.00714 and 2606.29150 (inferred, reviewer)"
+2610.19628,2607.00714,other,reviewer-inferred,"theoretical counterpart to 2607.00714 and 2606.29150 (inferred, reviewer)"
+2610.19628,2610.09759,other,reviewer-inferred,"...rried state"" limit noted by cluster D/E and with Unrolled Flow Models 2610.09759 (inferred, reviewer)...."
+2610.23036,2502.05171,builds_on,stated,"its design is the ""Huginn-style"" arm of 2610.23036 (stated in snippet)."
+2610.23036,2510.25741,extends,stated,"extended/retested by 2610.00673, 2610.23036, 2605.26733 (uses Ouro-1.4B as base), 2605.07721 (fine-tunes from Ouro) (stated in snippets)."
+2610.23036,2605.09165,other,reviewer-inferred,"consistent with 2607.16051, 2606.04438, and 2610.23036 MoE results (inferred)."
+2610.23036,2610.00673,contradicts,reviewer-inferred,"input-injection finding conflicts in sign by task with the conversion recipe of 2610.00673, which needs a learned input-mixing scalar (inferred, reviewer)."
+2610.25004,2607.16051,builds_on,stated,"UpLoop 2610.25004 says it breaks the ""commonly observed saturation at two loops (R=2)"" (stated in that abstract)."
+2610.25998,2310.07923,compares_to,reviewer-inferred,"CoT side of the CoT-vs-loop separations in 2505.19245, 2509.25239, 2605.30757 and 2610.25998 (inferred, reviewer)."
+2610.25998,2605.28600,other,reviewer-inferred,Learning-dynamics counterpart to the expressivity result of 2610.25998 (inferred).
+2610.25998,2605.30757,other,reviewer-inferred,"Constructive counterpart to the separation in 2605.30757: here the full context/KV state is retained (inferred, reviewer)."
+2610.27641,2605.11125,builds_on,stated,BCT 2610.27641 reuses its TinyGSM checkpoints (snippet).
+2610.28559,2602.16813,extends,stated,"extended by 2606.24773 (FMLM+), 2607.00714 (FMLM*), 2610.42018 (aFMLM), 2610.28559 (Lafa) (stated in their snippets/README)"
+2610.28559,2610.42018,extends,reviewer-inferred,"extends 2602.16813 and asynchronous flows 2610.42018 (inferred from authorship and design, reviewer)."
+2610.30066,2506.10892,builds_on,reviewer-inferred,builds on Duo (inferred).
+2610.30066,2605.26106,compares_to,stated,Looped UDLM 2610.30066 cites it and contrasts masked vs uniform (stated in snippet).
+2610.30068,2208.04202,builds_on,stated,"uses self-conditioning 2208.04202 (stated in snippet: ""Self-Conditioning (SC; Chen et al., 2022) or Loopholing (Jo et al., 2026)"")."
+2610.30068,2510.19304,extends,stated,extended by 2610.30068 (stated)
+2610.41720,2510.25741,other,reviewer-inferred,related to Ouro's layer-duplication upcycling of the 2.6B model (inferred).
+2610.42018,2602.16813,extends,stated,"extended by 2606.24773 (FMLM+), 2607.00714 (FMLM*), 2610.42018 (aFMLM), 2610.28559 (Lafa) (stated in their snippets/README)"
+2610.42030,2511.07384,contradicts,reviewer-inferred,"challenges 2511.07384, 2610.25004 style retrofits (inferred, reviewer)"
+2610.42030,2604.21106,other,reviewer-inferred,consistent with 2604.21106 (inferred).
+2610.42030,2610.25004,contradicts,reviewer-inferred,"challenges 2511.07384, 2610.25004 style retrofits (inferred, reviewer)"
+2611.02666,2609.33947,other,stated,cited by 2611.02666 (snippet).
+2611.13594,2503.03961,other,reviewer-inferred,relevant to the Merrill & Sabharwal depth line [2503.03961] (inferred).
+2611.26275,2605.26106,other,reviewer-inferred,"same idea as LoopMDM 2605.26106 / ALoDLM 2610.04198 at larger scale (inferred, reviewer)."
+2611.26275,2610.04198,other,reviewer-inferred,"same idea as LoopMDM 2605.26106 / ALoDLM 2610.04198 at larger scale (inferred, reviewer)."
+2611.32416,2212.11972,builds_on,reviewer-inferred,"precursor of Loopholing 2510.19304, CSRR 2611.32416, Looped Flows 2609.11801 stateful denoiser (inferred)."
+2611.32416,2510.19304,other,reviewer-inferred,"carried-state approach like Loopholing 2510.19304, MetaState 2603.01331 (stated as prior work in related snippets for MetaState; inferred for Loopholing)."
+2611.32416,2603.01331,other,reviewer-inferred,"same family as CSRR 2611.32416, Loopholing 2510.19304 (inferred)."
+arcprize-hrm-analysis,2506.21734,contradicts,stated,"critiqued by 2510.00355, arcprize-hrm-analysis, 2601.10679 (stated in snippets)."
+deebert-acl2020,elbayad2020-depth-adaptive,other,reviewer-inferred,sibling of CALM [2207.07061] and the depth-adaptive transformer (inferred).
+iclr26-trm-attractor-landscape,2601.10679,other,reviewer-inferred,agrees with 2601.10679 (HRM guessing / attractors) and motivates 2605.19943 and 2605.21488 (inferred).
+icml2026-khalil-inference-frontiers,2502.06768,other,reviewer-inferred,Supports Khalil & Kundu's early-commitment explanation [icml2026-khalil-inference-frontiers] (inferred).
+icml2026-khalil-inference-frontiers,2508.15487,compares_to,stated,Used as diffusion baseline by Khalil & Kundu [icml2026-khalil-inference-frontiers] (stated in snippet).

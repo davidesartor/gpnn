@@ -1,6 +1,6 @@
 # Review plan (subagents)
 
-> **Status 2026-12-01:** running in reduced-access mode (arXiv/S2/OpenReview/HF blocked). See LOG.md. Steps that need full text are marked as deferred in REVIEW.md.
+> **Status 2026-12-01:** the reduced-access pass is complete (REVIEW.md, CORE_IDEAS.md, graph/, VERIFICATION.md). A full-text pass is still to do; see the bottom of LOG.md.
 
 Layout: notes/<arxiv_id>.md (per-paper schema), graph/{nodes.csv,edges.csv,maps/}, REVIEW.md, CORE_IDEAS.md, LOG.md.
 
